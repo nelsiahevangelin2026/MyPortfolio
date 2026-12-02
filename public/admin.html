@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Dashboard — Portfolio</title>
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link
+      href="https://googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-flex">
+        <a href="admin.html" class="logo"
+          >Admin <span class="italic-accent">Dashboard</span></a
+        >
+        <nav class="nav-links">
+          <a href="index.html" class="admin-pill">View Live Portfolio ↗</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container" style="padding: 2.5rem 1.5rem 5rem">
+      <!-- Status Banner for Feedback -->
+      <div
+        id="status-msg"
+        style="
+          display: none;
+          padding: 0.9rem 1.2rem;
+          border-radius: 10px;
+          margin-bottom: 1.5rem;
+          font-weight: 600;
+        "
+      ></div>
+
+      <!-- 1. Edit Profile Section -->
+      <section class="card" style="margin-bottom: 2rem">
+        <h2 style="margin-bottom: 1rem">1. Edit Profile Details</h2>
+        <form id="profile-form">
+          <label>Full Name *</label>
+          <input type="text" id="prof-name" required />
+
+          <label>Role / Headline *</label>
+          <input type="text" id="prof-role" required />
+
+          <label>Short Bio</label>
+          <textarea id="prof-bio" rows="3"></textarea>
+
+          <label>Email</label>
+          <input type="email" id="prof-email" />
+
+          <label>GitHub URL</label>
+          <input type="url" id="prof-github" />
+
+          <label>LinkedIn URL</label>
+          <input type="url" id="prof-linkedin" />
+
+          <button type="submit">Save Profile</button>
+        </form>
+      </section>
+
+      <!-- 2. Manage Skills Section -->
+      <section class="card" style="margin-bottom: 2rem">
+        <h2 style="margin-bottom: 1rem">2. Manage Skills</h2>
+        <form id="skill-form">
+          <input type="hidden" id="skill-id" />
+          <label>Skill Name *</label>
+          <input
+            type="text"
+            id="skill-name"
+            placeholder="e.g., Python, React, Git"
+            required
+          />
+
+          <label>Proficiency Level</label>
+          <select id="skill-level">
+            <option value="Beginner">Beginner</option>
+            <option value="Intermediate">Intermediate</option>
+            <option value="Advanced">Advanced</option>
+          </select>
+
+          <button type="submit" id="skill-submit-btn">Add Skill</button>
+          <button
+            type="button"
+            id="skill-cancel-btn"
+            class="secondary"
+            style="display: none"
+            onclick="resetSkillForm()"
+          >
+            Cancel Edit
+          </button>
+        </form>
+
+        <div id="admin-skills-list" style="margin-top: 1.5rem"></div>
+      </section>
+
+      <!-- 3. Manage Projects Section -->
+      <section class="card" style="margin-bottom: 2rem">
+        <h2 style="margin-bottom: 1rem">3. Manage Projects</h2>
+        <form id="project-form">
+          <input type="hidden" id="project-id" />
+          <label>Project Title *</label>
+          <input
+            type="text"
+            id="project-title"
+            placeholder="e.g., Smart Study Scheduler"
+            required
+          />
+
+          <label>Description *</label>
+          <textarea
+            id="project-desc"
+            rows="3"
+            placeholder="What does this project do?"
+            required
+          ></textarea>
+
+          <label>Tech Stack (comma-separated)</label>
+          <input
+            type="text"
+            id="project-tech"
+            placeholder="e.g., HTML, CSS, Node.js, Express"
+          />
+
+          <label>GitHub / Live Link</label>
+          <input
+            type="url"
+            id="project-link"
+            placeholder="https://github.com..."
+          />
+
+          <button type="submit" id="project-submit-btn">Add Project</button>
+          <button
+            type="button"
+            id="project-cancel-btn"
+            class="secondary"
+            style="display: none"
+            onclick="resetProjectForm()"
+          >
+            Cancel Edit
+          </button>
+        </form>
+
+        <div id="admin-projects-list" style="margin-top: 1.5rem"></div>
+      </section>
+
+      <!-- 4. Manage Achievements / Honors Section -->
+      <section class="card">
+        <h2 style="margin-bottom: 1rem">4. Manage Achievements & Honors</h2>
+        <form id="achievement-form">
+          <input type="hidden" id="ach-id" />
+          <label>Achievement Title *</label>
+          <input
+            type="text"
+            id="ach-title"
+            placeholder="e.g., MARVEL UVCE Web Track"
+            required
+          />
+
+          <label>Year *</label>
+          <input type="text" id="ach-year" placeholder="e.g., 2026" required />
+
+          <label>Description</label>
+          <textarea
+            id="ach-desc"
+            rows="2"
+            placeholder="Short summary of the achievement"
+          ></textarea>
+
+          <button type="submit" id="ach-submit-btn">Add Achievement</button>
+          <button
+            type="button"
+            id="ach-cancel-btn"
+            class="secondary"
+            style="display: none"
+            onclick="resetAchForm()"
+          >
+            Cancel Edit
+          </button>
+        </form>
+
+        <div id="admin-achievements-list" style="margin-top: 1.5rem"></div>
+      </section>
+    </main>
+
+    <script src="admin.js"></script>
+  </body>
+</html>

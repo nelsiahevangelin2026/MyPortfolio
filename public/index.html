@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portfolio</title>
+    <!-- Editorial Fonts: Playfair Display (for stylish italic accents) + Plus Jakarta Sans -->
+    <link href="https://googleapis.com" rel="stylesheet" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link
+      href="https://googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Top Minimal Navigation -->
+    <header class="navbar">
+      <div class="container nav-flex">
+        <a href="#" class="logo" id="nav-name">Portfolio</a>
+        <nav class="nav-links">
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#achievements">Honors</a>
+          <a href="#contact">Contact</a>
+          <a href="admin.html" class="admin-pill">Admin Dashboard ↗</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- Editorial Hero Section -->
+      <section id="about" class="hero-section">
+        <p class="eyebrow">Hey there! I am</p>
+        <h1 class="hero-title" id="profile-name">Loading...</h1>
+        <div class="hero-grid">
+          <div class="hero-role-box">
+            <span class="accent-dot"></span>
+            <span id="profile-role">Engineering Student</span>
+          </div>
+          <p class="hero-bio" id="profile-bio"></p>
+        </div>
+      </section>
+
+      <!-- Skills Section (Things I Can Help You With) -->
+      <section id="skills" class="section-block">
+        <div class="section-header">
+          <span class="section-label">THINGS I CAN HELP YOU WITH</span>
+          <h2 class="section-title">
+            Sk<span class="italic-accent">i</span>lls & Stack
+          </h2>
+        </div>
+        <div id="skills-list" class="skills-wrap"></div>
+      </section>
+
+      <!-- Project Works Section -->
+      <section id="projects" class="section-block">
+        <div class="section-header">
+          <span class="section-label"
+            >SELECTED WORKS <span id="project-count">(00)</span></span
+          >
+          <h2 class="section-title">
+            Pro<span class="italic-accent">j</span>ect Works
+          </h2>
+        </div>
+        <div id="projects-list" class="projects-stack"></div>
+      </section>
+
+      <!-- Honors & Achievements Section -->
+      <section id="achievements" class="section-block">
+        <div class="section-header">
+          <span class="section-label">AWARDS & RECOGNITION</span>
+          <h2 class="section-title">
+            Ho<span class="italic-accent">n</span>ors
+          </h2>
+        </div>
+        <div id="achievements-list" class="honors-list"></div>
+      </section>
+    </main>
+
+    <!-- Big Connect Footer -->
+    <footer id="contact" class="connect-footer">
+      <div class="container">
+        <h2 class="footer-heading">
+          Let's <span class="italic-accent">Connect</span> About<br />the Next
+          Big Thing.
+        </h2>
+        <div class="social-row">
+          <a id="profile-email" href="#" class="social-btn">Email Me ↗</a>
+          <a id="profile-github" href="#" target="_blank" class="social-btn"
+            >GitHub ↗</a
+          >
+          <a id="profile-linkedin" href="#" target="_blank" class="social-btn"
+            >LinkedIn ↗</a
+          >
+        </div>
+        <p class="copyright">
+          © 2026 • Built dynamically with Node.js & Express
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

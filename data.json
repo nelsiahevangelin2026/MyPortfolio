@@ -1,0 +1,46 @@
+{
+  "profile": {
+    "name": "M NELSIAH EVANGELIN",
+    "role": "ECE Engineering Student at UVCE",
+    "bio": "\"First-year Electronics & Communication Engineering (ECE) student at UVCE, exploring the intersection of hardware and software.",
+    "email": "nelsiahevangelin27@gmail.com",
+    "github": "https://github.com",
+    "linkedin": "https://linkedin.com"
+  },
+  "skills": [
+    {
+      "name": "c programming",
+      "level": "Beginner",
+      "id": 1796196059406
+    },
+    {
+      "name": "Introduction to semiconductors",
+      "level": "Beginner",
+      "id": 1796196077496
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Dynamic Personal Portfolio",
+      "description": "A full-stack portfolio with an admin dashboard built using Node.js, Express, and REST APIs.",
+      "techStack": "HTML, CSS, JavaScript, Node.js, Express",
+      "link": "https://github.com/marvel-portfolio"
+    },
+    {
+      "title": "Smart Study Scheduler Agent",
+      "description": "Its a Smart Study Scheduler Agent that automatically organises and prioritizes study plans.",
+      "techStack": "Python,AI Agents, Vibe Coding",
+      "link": "https://lnkd.in/dPfs2MEg",
+      "id": 1796196424602
+    }
+  ],
+  "achievements": [
+    {
+      "id": 1,
+      "title": "MARVEL UVCE Web Development Track",
+      "year": "2026",
+      "description": "Built and deployed a dynamic full-stack portfolio application."
+    }
+  ]
+}
